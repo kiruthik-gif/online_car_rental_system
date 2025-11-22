@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f4f7fb;
+      color: #222;
+    }
+
+    .header {
+      background-color: #2575fc;
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+      border-radius: 0 0 40px 40px;
+      animation: slideDown 1.2s ease;
+      position: relative;
+    }
+
+    .header h1 {
+      font-size: 3rem;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      font-weight: 400;
+    }
+
+  
+    .home-btn {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      background: white;
+      color: #2575fc;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 10px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .home-btn:hover {
+      background: #e9f2ff;
+      transform: scale(1.1);
+    }
+
+    .terms-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .term-card {
+      background: #e9f2ff;
+      padding: 25px 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      animation: fadeUp 1s ease;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .term-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .term-card h2 {
+      color: #0b3d91;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .term-card p {
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <a href="index.html" class="home-btn">🏠 Home</a>
+    <h1>⚙️ Terms of Service</h1>
+    <p>Understand the rules, responsibilities, and policies of using our service.</p>
+  </div>
+
+  <div class="terms-section">
+    <div class="term-card">
+      <h2>1. Acceptance of Terms</h2>
+      <p>By accessing or using our service, you agree to follow all rules and guidelines mentioned in these Terms of Service.</p>
+    </div>
+
+    <div class="term-card">
+      <h2>2. User Responsibilities</h2>
+      <p>Users must provide accurate information and use the platform only for lawful purposes. Misuse or fraudulent activity is prohibited.</p>
+    </div>
+
+    <div class="term-card">
+      <h2>3. Service Modifications</h2>
+      <p>We reserve the right to modify, suspend, or discontinue any part of the service at any time, with or without prior notice.</p>
+    </div>
+
+    <div class="term-card">
+      <h2>4. Data Protection</h2>
+      <p>Your personal information is handled as per our Privacy Policy to ensure maximum data safety and confidentiality.</p>
+    </div>
+
+    <div class="term-card">
+      <h2>5. Limitation of Liability</h2>
+      <p>We are not responsible for indirect or accidental damages caused by the use or inability to use the service.</p>
+    </div>
+  </div>
+</body>
+</html>
+
+

@@ -1,0 +1,295 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    /* font-family: "Crimson Text", serif; */
+    font-family:'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+    animation: slideDown 1.2s ease;
+    position: relative; 
+
+}
+ body{
+    color:white;
+    background: #f5f7ff;
+}
+.headerr{
+    animation: slideDown 1.2s ease;
+    position: relative; 
+}
+
+#label{
+    padding: 1%;
+    font-size: 25px;
+    color:rgb(203, 212, 212);
+}
+.place{
+    background:transparent;
+    background-color: #063a94;
+    border:0;
+    width: 400px;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+
+}
+.search-bar {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.search-bar input {
+  width: 80%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+.profile{
+    padding-left:95%;
+    
+}
+ .loc-plc{
+    background:transparent;
+    border:0;color:white;
+    font-weight:600;
+    cursor:pointer;
+    background-color: white;
+    color:black;
+
+}
+option{
+     background-color: white;
+     color:black;
+}
+label{
+   font-size:12px;
+   opacity:9;
+}
+input{ 
+    background-color: whitesmoke;
+    
+}
+#seeall{
+    color:rgb(61, 144, 246);
+    font-size: 15px;
+    text-decoration: none;
+    padding-left: 94%;
+}
+#content{
+    background-color: rgb(241, 241, 241);
+    padding: 17px;
+    border-radius: 2.9%;
+    animation: slideDown 1.2s ease;
+    position: relative;
+}
+
+.brands-section {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.brands-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brands {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.brand-card {
+  background: white;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 30px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.brand-card:hover {
+  background: #007bff;
+  color: white;
+  transform: scale(1.05);
+}
+/* mmm */
+.rental-car{
+    color: black;
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    padding: 17px;
+}
+#carabt{
+  background:#e7f0ff;
+
+} 
+.carcard {
+      display: inline-block;
+      background: #2575fc;
+      
+      width: 300px;
+      border-radius: 12px 12px 12px 12px;
+      padding: 15px;
+      margin-bottom: 20px;
+      margin-right: 50px; 
+      animation: fadeUp 1s ease;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .carcard:hover{
+      transform: scale(1.1,1.1);
+      transform: 5s;
+      cursor:grab;
+      transition-behavior:smooth;
+      transition-delay: 0.2s;
+      border-style: solid;
+      border-width: 2px;
+      border-color: #133876; 
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.55);
+      cursor: grab;
+
+      
+    }
+    .carheader {
+      display: inline; 
+
+    }
+    .rating-str {
+      color: orange;
+      font-weight: bold;
+    }
+    .like {
+      color: red;
+      font-size: 20px;
+    }
+    img {
+      width:100%;
+      height: 50%;
+      border-radius: 8px;
+      margin: 10px 0; 
+      
+    }
+    .car-name {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .money {
+      color: #FFd700;
+      font-weight: bold;
+    }
+    .carinfo {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+@keyframes appear{
+  from{
+    opacity: 0;
+    scale: 0;
+  }
+  to{
+    opacity: 1;
+    scale: 0.90;
+  }
+}
+body{
+  animation: appear 3s linear;
+  animation-timeline: view();
+  animation-range: entry 0;
+}
+.footer{
+  /* background-color: svg(wave); */
+  text-align: center;
+ background-color:  #2575fc;
+  color: white;
+  width: 100%;
+  min-height: 40%;  
+  margin-top: 4%;
+  animation: fadeUp 1s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.ftr{
+  margin-bottom: 5%;
+
+}
+#privacy{
+  border-radius: 25px;
+  padding: 10px 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+#privacy:hover,#terms:hover{
+      background: #4d88ef;
+      color: #e7f0ff;
+      transform: scale(1.1);
+}
+#privacy{
+    margin: 10px 40px 7px 4px;
+    background:  #409cff;;
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#terms{
+    background:  #4da3ff;
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+ 
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    } 
+    .book-btn {
+  background: #a8cef7;
+  color: rgb(32, 45, 65);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: 4%;
+  transition: 0.3s;
+}
+#contact{
+  margin-left: 80%;
+  justify-content: space-around;
+}
+    

@@ -1,0 +1,231 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car-Rental</title>
+    <link rel="icon" href="icon.img.jpg">
+    <!-- <script src="script.js" defer></script> -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- <button onclick="checkAdmin()" style="margin: 10px 1px 10px 98%;">🔑</button>
+    <script>
+        function admin() {
+            window.location.href="admin.js";
+        }
+    </script> -->
+    <!-- put this near your profile icon in index.html header -->
+<div class="admin-key">
+  <button onclick="location.href='adminpass.html'" title="Admin">
+    <!-- small key svg -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFD166">
+      <path d="M7 14a5 5 0 1 1 3.9-8.1L21 15v4h-2v-2h-2v2h-4l-7-5z"/>
+    </svg>
+  </button>
+</div>
+
+<!-- optionally some CSS in style.css -->
+<style>
+  .admin-key button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+  }
+  .admin-key button:hover { transform: scale(1.05); }
+</style>
+
+
+
+    <header class="headerr" style="height: 35%;width: 100%; background-color: #2575fc;border-radius: 0 0;">
+        <div class="header">
+            <section id="">
+                <nav id="label">
+                    <h3 style="color:black; ;font-family: bold; font-size: 25px;text-align:left; color:#ffffff;background-color: #2575fc;width: 100%;">Welcome, <span id="userName"></span>🤝</h3>
+
+    <script>
+        document.getElementById("userName").textContent = localStorage.getItem("currentUser");
+    </script>
+                    <!-- <lebel>🚗Location</lebel> -->
+                     <a href="signup.html" style="left: 90%;color:white; font-size: 18px;">Sign Out</a>
+</html>
+
+</nav>
+<center>
+    <!-- <select id="loc-plc"
+        style="width: 84%;background-color: #377bf0; display:transparent;opacity: .9;border: none;outline: none;color:white;font-size: 123%;">
+        <option class=place value="area">Trichy,Tamilnadu</option>
+        </svg>
+        <option class=place value="area">Chennai,Tamilnadu</option>
+        <option class=place value="area">Salem,Tamilnadu</option>
+        <option class=place value="area">Pondy,Tamilnadu</option>
+        <option class=place value="area">Cuddalore,Tamilnadu</option>
+    </select> -->
+    <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="Serach for cars,brands....">
+    </div>
+</center>
+</section>
+</header>
+</div>
+<section class="brands-section">
+    <div class="brands-header">
+        <h2 style="color: black;">Brands</h2>
+        <a href="bm.html">See All</a>
+    </div>
+    <div class="brands">
+        <div class="brand-card">BMW</div>
+        <div class="brand-card">TESLA</div>
+        <div class="brand-card">TATA</div>
+        <div class="brand-card">TOYOTA</div>
+        <div class="brand-card">HONDA</div>
+    </div>
+</section>
+
+<body>
+    <section id="carabt">
+        <h3 class="rental-car">Renatl Cars</h3>
+
+        <nav id="image">
+            <div class="carcard" style="margin-left: 4%;">
+                <div class="carheader">
+                    <div class="rating-str">⭐ 4.9</div>
+                </div>
+                <div class="car-img" style="text-align: center;">
+                    <div class="cardd"><img src="bmwm2.jpg" alt="BMW M2"></div>
+                </div>
+                <h3>Bmw M2</h3>
+                <div class="Money">$1Cr</div>
+                <div class="carinfo">
+                    <nav>⚙️ Manual</nav>
+                    <nav>⛽ Petrol</nav>
+                    <nav>👥 5 Seats</nav>
+
+                    <!-- <button class="book-btn">Book Now</button> -->
+                </div>
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+            </div>
+            <nav class="carcard">
+                <nav class="carheader">
+                    <nav class="rating-str">⭐ 4.3</nav>
+                  
+                </nav>
+                <nav class="car-img">
+                    <img src="teslamodely.jpg" alt="Tesala Electric">
+                </nav>
+                <h3>Tesla Model Y</h3>
+                <nav class="money">59.89 Lakh</nav>
+                <nav class="carinfo">
+                    <nav>⚙️ Automatic</nav>
+                    <nav>⛽ Electric</nav>
+                    <nav>👥 4 Seats</nav>
+                </nav>
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+
+            </nav>
+            <nav class="carcard">
+                <nav class="carheader">
+                    <nav class="rating-str">⭐ 4.8</nav>
+                    
+                </nav>
+                <nav class="car-img">
+                    <img src="honda.jpg" alt="Honda Accord">
+                </nav>
+                <h3>Honda Accord</h3>
+                <nav class="money">43.21 Lakh</nav>
+                <nav class="carinfo">
+                    <nav>⚙️ Manual</nav>
+                    <nav>⛽ Petrol</nav>
+                    <nav>👥 5 Seats</nav>
+                </nav>
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+
+            </nav>
+            <nav class="carcard" style="margin-left: 4%;">
+                <nav class="carheader">
+                    <nav class="rating-str">⭐ 4.5</nav>
+                </nav>
+                <nav class="car-img">
+                    <img src="Hyundai.jpg" alt="Hyundai Elantra">
+                </nav>
+                <h3>Hyundai Elantra</h3>
+                <nav class="money">3.21 Lakh</nav>
+                <nav class="carinfo">
+                    <nav>⚙️ Manual</nav>
+                    <nav>⛽ Petrol</nav>
+                    <nav>👥 5 Seats</nav>
+                </nav>
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+            </nav>
+            <nav class="carcard">
+                <nav class="carheader">
+                    <nav class="rating-str">⭐ 4.9</nav>
+                </nav>
+                <nav class="car-img">
+                    <img src="tata.jpg" alt="Tata Tiago">
+                </nav>
+                <nav class="car-name">Tata Tiago</nav>
+                <h3>5.39Lakh</h3>
+                <nav class="carinfo">
+                    <nav>⚙️ Manual</nav>
+                    <nav>⛽ Petrol</nav>
+                    <nav>👥 5 Seats</nav>
+                </nav>
+
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+            </nav>
+            <nav class="carcard">
+                <nav class="carheader">
+                    <nav class="rating-str">⭐ 4.9</nav>
+                </nav>
+                <nav class="car-img">
+                    <img src="totyota1.jpg" alt="Toyoto">
+                </nav>
+                <h3>Toyoto Fortuner AT 2.8</h3>
+                <nav class="money">4.41Lakh</nav>
+                <nav class="carinfo">
+                    <nav>⚙️ Manual</nav>
+                    <nav>⛽ Disel</nav>
+                    <nav>👥 9 Seats</nav>
+                </nav>
+                <center>
+                    <button class="book-btn">Book Now</button>
+                </center>
+            </nav>
+        </nav>
+        </nav>
+    </section>
+    <footer class="footer">
+        <p style="height: 10%;padding-top: 60px;">© 2025 RenatcarContent. All rights reserved</p>
+        <nav class="ftr">
+            <a href="privacy.html" data-discover="true" id="privacy" style="color:white; padding-right: 10px;">🔒
+                Privacy policy</a>
+            <a href="terms.html" data-discover="true" id="terms" style="color:white;padding-right: 10px;">⚙️Terms Of
+                Service</a>
+        </nav>
+        <nav id="contact">
+        <h4 style="color: #ffffff;">📞Contact us:8838765806</h4>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

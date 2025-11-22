@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User PDF Auto Generate</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <h2 id="statusText">Generating your login details...</h2>
+
+  <script>
+    window.onload = () => {
+      const username = localStorage.getItem("loggedUser");
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF();
+
+      doc.text("User Login Information", 20, 20);
+      doc.text(`Logged in User: ${username}`, 20, 40);
+      doc.text(`Generated On: ${new Date().toLocaleString()}`, 20, 60);
+      doc.text("Thank you for logging in!", 20, 80);
+
+      doc.save(`${username}_login.pdf`);
+
+      // Optional: After saving PDF, redirect to index.html (your main page)
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 2000);
+    };
+  </script>
+</body>
+</html>

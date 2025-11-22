@@ -1,0 +1,51 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Access</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body{font-family: Poppins, sans-serif;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        height:100vh;
+        margin:0;
+        background:#2575fc;
+    }
+    .admin-box{
+        background:white;
+        padding:28px;
+        border-radius:12px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.08);
+        width:420px;
+        text-align:center;
+    
+    }
+    .admin-box input{
+        width:100%;
+        padding:10px;
+        margin-top:12px;
+        border:1px solid #ddd;
+        border-radius:8px;
+    }
+    .admin-box button{margin-top:14px;padding:10px 16px;border:none;background:#2575fc;color:#fff;border-radius:8px;cursor:pointer}
+    .small{font-size:0.9rem;color:#666;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="admin-box">
+    <h2>Admin Access 🔐</h2>
+    <p class="small">Enter admin password to continue</p>
+    <input id="adminPass" type="password" placeholder="Admin password" autofocus />
+    <button id="adminCheckBtn">Enter</button>
+    <p id="msg" style="color:red;margin-top:8px"></p>
+  </div>
+
+  <script src="adminpass.js" defer></script>
+</body>
+</html>
+

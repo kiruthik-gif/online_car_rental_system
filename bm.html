@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Catalog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: white;
+    }
+
+    header {
+      background-color: #2575fc;
+      color: white;
+      text-align: center;
+      padding: 40px 10px;
+      border-radius: 0 0 40px 40px;
+      animation: fadeDown 1s ease;
+    }
+    .home-btn {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      background: white;
+      color: #2575fc;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 10px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    .car-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      animation: fadeUp 1s ease;
+    }
+
+    .car {
+      background: #e9f2ff;
+      border-radius: 20px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.4s;
+    }
+
+    .car:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    .car img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .car h3 {
+      color: #2575fc;
+      margin: 10px 0 5px;
+    }
+
+    .car p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .btn {
+      background: #2575fc;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 8px 20px;
+      margin: 10px 0 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0b3d91;
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+     <a href="index.html" class="home-btn">🏠 Home</a>
+    <h1>🚗 Rental Car</h1>
+    <p>Choose a car to see full details</p>
+    <h3 style="left:80%">More info conatctus:8838765806📞</h3>
+  </header>
+
+  <div class="car-container">
+    <div class="car">
+      <img src="bmwx5.jpg" alt="BMW">
+      <h3>BMW X5</h3>
+      <p>Price: ₹2.2 Cr</p>
+      <p>Fuel: Petrol | Manual | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://www.bmw.in/en/all-models/x-series/x7/2022/bmw-x7-overview.html')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="Tata Harrier.jpg" alt="Tata">
+      <h3>Tata Harrier</h3>
+      <p>Price: ₹20 L</p>
+      <p>Fuel: Diesel | Automatic | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://cars.tatamotors.com/harrier/ice.html')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="tesala2.jpg" alt="Tesla">
+     
+      <h3>Tesla Model S</h3>
+      <p>Price: ₹1.5 Cr</p>
+      <p>Fuel: Electric | Auto | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://www.tesla.com/models')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="Toyota Fortuner.jpg" alt="Toyota">
+      <h3>Toyota Fortuner</h3>
+      <p>Price: ₹45 L</p>
+      <p>Fuel: Diesel | Auto | 7 Seater</p>
+      <button class="btn" onclick="openCar('https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="honfacity.jpg" alt="Honda">
+      <h3>Honda City</h3>
+      <p>Price: ₹14 L</p>
+      <p>Fuel: Petrol | Manual | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://www.hondacarindia.com/honda-city-5th-generation')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="audiq7.jpg" alt="Audi">
+      <h3>Audi Q7</h3>
+      <p>Price: ₹85 L</p>
+      <p>Fuel: Petrol | Auto | 7 Seater</p>
+      <button class="btn" onclick="openCar('https://www.audi.in/en/models/q7/q7-suv2025/')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="jeepcompass.jpg" alt="Jeep">
+      <h3>Jeep Compass</h3>
+      <p>Price: ₹25 L</p>
+      <p>Fuel: Diesel | Manual | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://www.jeep-india.com/new-compass.html')">View Details</button>
+    </div>
+
+    <div class="car">
+      <img src="mercals.jpg" alt="Mercedes">
+      <h3>Mercedes GLC</h3>
+      <p>Price: ₹1 Cr</p>
+      <p>Fuel: Petrol | Auto | 5 Seater</p>
+      <button class="btn" onclick="openCar('https://www.carwale.com/mercedes-benz-cars/glc/')">View Details</button>
+    </div>
+  </div>
+
+  <script>
+    function openCar(car) {
+      window.location.href = car + "connect.html";
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,63 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+      background: #f3f6ff;
+      padding: 40px;
+      text-align: center;
+    }
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 80%;
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px 18px;
+    }
+    th {
+      background: #2575fc;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h2>📋 Booking Details</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>User</th>
+        <th>Car</th>
+        <th>Booked Time</th>
+      </tr>
+    </thead>
+    <tbody id="bookings"></tbody>
+  </table>
+
+  <script>
+    const bookings = JSON.parse(localStorage.getItem("bookings") || "[]");
+    const tbody = document.getElementById("bookings");
+    if (bookings.length === 0) {
+      tbody.innerHTML = "<tr><td colspan='3'>No bookings found</td></tr>";
+    } else {
+      bookings.forEach(b => {
+        tbody.innerHTML += `
+          <tr>
+            <td>${b.user}</td>
+            <td>${b.car}</td>
+            <td>${b.time}</td>
+          </tr>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>
